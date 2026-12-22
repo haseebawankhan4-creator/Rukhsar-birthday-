@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1f5">
+<title>Happy Birthday, Rukhsar Khan!</title>
+<style>
+:root{--pink:#e76b91;--rose:#b94f76;--ink:#49323d;--cream:#fff8f7}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(145deg,#fff7f4,#ffeaf1 55%,#fff9f4);min-height:100vh}
+main{max-width:900px;margin:auto;padding:28px 18px 60px}
+.hero{text-align:center;padding:54px 18px 38px;border:1px solid #f5cbd8;border-radius:28px;background:#ffffffb8;box-shadow:0 14px 45px #9b52601a}
+.eyebrow{font:600 12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(38px,8vw,72px);line-height:1.05;margin:15px 0;color:#b84f75}
+.sub{font-size:19px;line-height:1.6;margin:0 auto;max-width:570px}
+button{border:0;border-radius:999px;padding:14px 24px;margin-top:24px;background:var(--pink);color:white;font-size:15px;cursor:pointer;box-shadow:0 7px 18px #d66b8b40}
+button:hover{background:#ce587f}
+#surprise{display:none;margin:26px auto 0;max-width:650px;padding:22px;border-radius:20px;background:#fff5f7;border:1px solid #f4c5d4;font-size:18px;line-height:1.75}
+.section{margin-top:34px;padding:28px 22px;border-radius:24px;background:#ffffffc9;border:1px solid #f4d5df}
+h2{text-align:center;color:#b84f75;font-size:29px;margin:0 0 10px}
+.note{text-align:center;line-height:1.7;margin:0 auto 20px;max-width:620px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gallery figure{margin:0;background:#fff;border-radius:18px;padding:8px;box-shadow:0 8px 25px #74445418}
+.gallery img{width:100%;height:360px;object-fit:cover;display:block;border-radius:13px}
+figcaption{text-align:center;padding:10px 5px 5px;font-style:italic;color:#8b5268}
+.footer{text-align:center;padding:30px 10px 0;color:#9b6077;font-size:14px}
+.heart{color:#dc6b91}
+@media(max-width:560px){main{padding:14px 12px 40px}.hero{padding:42px 14px 30px}.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:520px;object-fit:contain;background:#f8edf1}}
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div class="eyebrow">A little birthday surprise</div>
+    <h1>Happy Birthday,<br>Rukhsar Khan!</h1>
+    <p class="sub">Wishing you a day filled with happiness, laughter, kind moments, and beautiful memories. 🌷</p>
+    <button id="openBtn" type="button">Open your surprise ✨</button>
+    <div id="surprise" aria-live="polite">
+      <strong>Dear Rukhsar,</strong><br>
+      May this new year of your life bring you peace, good health, success, and countless reasons to smile. May Allah bless you and make your wishes come true. Have a wonderful birthday! 🎂
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Our Memories <span class="heart">♥</span></h2>
+    <p class="note">A couple of moments worth keeping close. May there be many more happy memories ahead.</p>
+    <div class="gallery">
+      <figure><img src="assets/memory-1.png" alt="A shared memory"><figcaption>A lovely memory</figcaption></figure>
+      <figure><img src="assets/memory-2.png" alt="Another shared memory"><figcaption>Another lovely memory</figcaption></figure>
+    </div>
+  </section>
+  <div class="footer">Made with care for Rukhsar Khan <span class="heart">♥</span><br>1 January</div>
+</main>
+<script>
+document.getElementById('openBtn').addEventListener('click',function(){
+  const box=document.getElementById('surprise');
+  box.style.display=box.style.display==='block'?'none':'block';
+  this.textContent=box.style.display==='block'?'Close surprise ♡':'Open your surprise ✨';
+});
+</script>
+</body>
+</html>
